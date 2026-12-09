@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>صفحة الاختبار</title>
+    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="loader"></div>
+      <div id="game" class="justify-center flex-column hidden">
+        <div id="hud">
+          <div id="hud-item">
+            <p id="progressText" class="hud-prefix">السؤال</p>
+            <div id="progressBar">
+              <div id="progressBarFull"></div>
+            </div>
+          </div>
+          <div id="hud-item" class="flex-center">
+            <a href="pro.html" class="home-btn">الرئيسية 🏠</a>
+          </div>
+          <div id="hud-item">
+            <p class="hud-prefix">النقاط</p>
+            <h1 class="hud-main-text" id="score">0</h1>
+          </div>
+        </div>
+        <h2 id="question">ما هو السؤال هنا؟</h2>
+        
+        <div class="choice-container">
+          <p class="choice-prefix">أ</p>
+          <p class="choice-text" data-number="1">الخيار 1</p>
+        </div>
+        <div class="choice-container">
+          <p class="choice-prefix">ب</p>
+          <p class="choice-text" data-number="2">الخيار 2</p>
+        </div>
+        <div class="choice-container">
+          <p class="choice-prefix">ج</p>
+          <p class="choice-text" data-number="3">الخيار 3</p>
+        </div>
+        <div class="choice-container">
+          <p class="choice-prefix">د</p>
+          <p class="choice-text" data-number="4">الخيار 4</p>
+        </div>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>

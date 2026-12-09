@@ -1,0 +1,63 @@
+#highScoresList {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 4rem;
+  width: 100%;
+  max-width: 40rem; 
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; 
+}
+
+.high-score-container {
+  display: flex;
+  width: 100%;
+  font-size: 1.8rem;
+  border: 0.1rem solid rgba(0, 173, 181, 0.25);
+  background-color: white;
+  border-radius: 8px; 
+  overflow: hidden; 
+  align-items: center;
+  box-sizing: border-box;
+  transition: transform 150ms, box-shadow 150ms;
+}
+
+.high-score-container:hover {
+  cursor: default;
+  transform: translateY(-0.1rem);
+  box-shadow: 0 0.4rem 1.4rem 0 rgba(0, 173, 181, 0.5);
+}
+
+.score-rank {
+  padding: 1.5rem 0; 
+  background-color: #00ADB5;
+  color: white;
+  width: 6rem; 
+  display: flex;             
+  justify-content: center;   
+  align-items: center;       
+  box-sizing: border-box;    
+  flex-shrink: 0;            
+  font-weight: bold;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+.score-text-layout {
+  padding: 1.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.player-name {
+  font-weight: bold;
+  color: #222831;
+}
+
+.player-score {
+  color: #00ADB5;
+  font-weight: bold;
+}
